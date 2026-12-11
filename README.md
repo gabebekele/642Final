@@ -226,9 +226,8 @@ The notebook [`notebooks/results_analysis.ipynb`](notebooks/results_analysis.ipy
 2. In the notebook's first code cell, use the following settings:
 
    ```python
-   SOURCE = "github"
-   GITHUB_URL = "https://github.com/gabebekele/642Final"
-   COMMIT_OR_TAG = "msml642-final"
+  GITHUB_URL = "https://github.com/gabebekele/642Final.git"
+  GIT_TAG = "msml642-final"
    ```
 
    Create the `msml642-final` tag after committing the final project files. Until the tag exists, set `COMMIT_OR_TAG = ""` to use the default branch; alternatively, supply the exact commit hash.
