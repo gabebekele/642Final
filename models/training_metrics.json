@@ -1,0 +1,42 @@
+{
+  "total_runs": 16,
+  "total_samples": 178246,
+  "training_samples": 59419,
+  "holdout_runs": [
+    "oval_clockwise_top_straight_0dd181cb.csv",
+    "oval_counterclockwise_curve_2_9243314f.csv",
+    "s_curve_clockwise_curve_1_0b2802ec.csv",
+    "s_curve_counterclockwise_bottom_straight_f8ebd199.csv"
+  ],
+  "holdout_samples": 47611,
+  "accuracy": 0.9996639432064018,
+  "macro_f1": 0.9994745773258681,
+  "labels": [
+    "left",
+    "straight",
+    "right"
+  ],
+  "confusion_matrix": [
+    [
+      5934,
+      0,
+      0
+    ],
+    [
+      15,
+      36332,
+      0
+    ],
+    [
+      0,
+      1,
+      5329
+    ]
+  ],
+  "features": [
+    "left_sensor",
+    "center_sensor",
+    "right_sensor"
+  ],
+  "model": "StandardScaler + MLPClassifier(hidden_layer_sizes=(32,16))"
+}

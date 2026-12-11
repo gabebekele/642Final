@@ -1,0 +1,11 @@
+run_id,track,controller,trial,start_label,start_x,start_y,start_heading_rad,completed,lap_time_s,trial_duration_s,line_loss_events,failure_reason,sector_1_s,sector_2_s,sector_3_s
+700e1ed7,monza,mlp,1,baseline,-0.11,-0.205,1.54296,1,136.736,138.08,0,,44.768,50.272,41.696
+3a97b342,monza,mlp,2,shift_-X_by_5_mm,-0.115,-0.205,1.54296,1,136.416,137.76,0,,44.448,50.272,41.696
+1354d378,monza,mlp,3,shift_+X_by_5_mm,-0.105,-0.205,1.54296,1,136.896,138.24,0,,44.928,50.272,41.696
+c67a01af,monza,mlp,4,rotate_-0.05_rad,-0.11,-0.205,1.492959,1,137.12,138.688,0,,45.088,50.336,41.696
+0ea46bc7,monza,mlp,5,rotate_+0.05_rad,-0.11,-0.205,1.59296,1,136.992,138.56,0,,45.024,50.272,41.696
+2d7e755f,monza,rule_based,1,baseline,-0.11,-0.205,1.54296,1,136.736,138.08,0,,44.768,50.272,41.696
+15752807,monza,rule_based,2,shift_-X_by_5_mm,-0.115,-0.205,1.54296,1,136.416,137.76,0,,44.448,50.272,41.696
+d05281e8,monza,rule_based,3,shift_+X_by_5_mm,-0.105,-0.205,1.54296,1,136.896,138.24,0,,44.928,50.272,41.696
+273cfd69,monza,rule_based,4,rotate_-0.05_rad,-0.11,-0.205,1.492959,1,137.12,138.688,0,,45.088,50.336,41.696
+e98019c6,monza,rule_based,5,rotate_+0.05_rad,-0.11,-0.205,1.59296,1,136.992,138.56,0,,45.024,50.272,41.696

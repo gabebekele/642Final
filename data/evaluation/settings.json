@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "track": "bahrain",
+  "trial": 6,
+  "start_label": "Demo Run",
+  "max_trial_s": 600.0,
+  "line_loss_s": 0.3,
+  "persistent_loss_failure_s": 3.0,
+  "gate_half_width_m": 0.05,
+  "sensor_threshold": 700
+}

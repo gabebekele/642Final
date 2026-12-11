@@ -1,0 +1,62 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puckGroundSensors.proto"
+
+WorldInfo {
+  info [
+    "Copyright (C) 2006 Laboratory of Intelligent Systems (LIS), EPFL"
+    "Thanks to jean-christophe.zufferey@epfl.ch"
+  ]
+}
+Viewpoint {
+  orientation -0.006349402552743264 0.9984627764595522 0.05506150299352135 1.5074152201850537
+  position -0.16316485496086658 0.08443549036739811 1.7139399795546573
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  rotation 0 0 1 -1.5708
+  floorSize 0.9 0.9
+  floorTileSize 0.9 0.9
+  floorAppearance PBRAppearance {
+    baseColorMap ImageTexture {
+      url [
+        "../textures/monza_validation.png"
+      ]
+    }
+    roughness 0.2
+    metalness 0
+  }
+  wallHeight 0.05
+}
+DEF EPUCK E-puck {
+  hidden position_0_0 425.3606608346866
+  hidden position_0_1 462.25583302933114
+  hidden rotation_1 0 -1 0 1.8959400535252822
+  hidden rotation_2 0 -1 0 2.6998797019582566
+  translation -0.11 -0.205 -6.39615e-05
+  rotation -0.0007109756304367005 0.0007310455483020359 0.9999994800428945 1.5429607296415142
+  controller "mlp_controller"
+  supervisor TRUE
+  groundSensorsSlot [
+    E-puckGroundSensors {
+    }
+  ]
+}
+DEF FINISH_GATE Pose {
+  translation -0.11 -0.18 0
+  rotation 0 0 1 1.57079632679
+}
+DEF SECTOR_1_GATE Pose {
+  translation 0.1134 0.3111 0
+}
+DEF SECTOR_2_GATE Pose {
+  translation 0.0527 -0.0316 0
+  rotation 0 0 1 -2.35
+}
