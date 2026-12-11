@@ -226,10 +226,10 @@ The notebook [`notebooks/results_analysis.ipynb`](notebooks/results_analysis.ipy
 2. In the notebook's first code cell, use the following settings:
 
    ```python
-  GITHUB_URL = "https://github.com/gabebekele/642Final.git"
-  GIT_TAG = "msml642-final"
+   GITHUB_URL = "https://github.com/gabebekele/642Final.git"
+   GIT_TAG = "msml642-final"
    ```
-   
+
 3. Select **Runtime → Run all**. The notebook reads `monza_results.csv`, `rio_results.csv`, `bahrain_results.csv`, and `training_metrics.json` from GitHub.
 4. Inspect the results table and figures in the notebook. The generated files under `report_outputs/` include `results_summary.csv`, `completion_rates.png`, `confusion_matrix.csv`, and `confusion_matrix.png`.
 
