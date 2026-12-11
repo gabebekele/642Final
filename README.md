@@ -229,8 +229,7 @@ The notebook [`notebooks/results_analysis.ipynb`](notebooks/results_analysis.ipy
   GITHUB_URL = "https://github.com/gabebekele/642Final.git"
   GIT_TAG = "msml642-final"
    ```
-
-   Create the `msml642-final` tag after committing the final project files. Until the tag exists, set `COMMIT_OR_TAG = ""` to use the default branch; alternatively, supply the exact commit hash.
+   
 3. Select **Runtime → Run all**. The notebook reads `monza_results.csv`, `rio_results.csv`, `bahrain_results.csv`, and `training_metrics.json` from GitHub.
 4. Inspect the results table and figures in the notebook. The generated files under `report_outputs/` include `results_summary.csv`, `completion_rates.png`, `confusion_matrix.csv`, and `confusion_matrix.png`.
 
